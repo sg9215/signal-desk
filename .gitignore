@@ -1,0 +1,8 @@
+# local run artifacts
+signal-desk-data/
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+examples/.work/

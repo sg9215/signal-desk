@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>News - Google</title>
+<item>
+  <title>Electric vehicle sales hit record quarter</title>
+  <link>https://news.example.com/g1-ev-record-quarter</link>
+  <pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g1-ev-record-quarter/feed">Reuters</source>
+</item>
+<item>
+  <title>New EV tax rules take effect in January</title>
+  <link>https://news.example.com/g2-ev-tax-rules</link>
+  <pubDate>Wed, 02 Dec 2026 01:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g2-ev-tax-rules/feed">The Gazette</source>
+</item>
+<item>
+  <title>Solid-state battery plant breaks ground</title>
+  <link>https://news.example.com/g3-battery-plant</link>
+  <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g3-battery-plant/feed">Automotive News</source>
+</item>
+<item>
+  <title>Charging network outage sparks frustration</title>
+  <link>https://news.example.com/g4-charging-outage</link>
+  <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g4-charging-outage/feed">Bloomberg</source>
+</item>
+<item>
+  <title>EV insurance premiums rise across Europe</title>
+  <link>https://news.example.com/g5-ev-insurance</link>
+  <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g5-ev-insurance/feed">Financial Daily</source>
+</item>
+<item>
+  <title>New EV models tackle range anxiety in winter tests</title>
+  <link>https://news.example.com/g6-range-tests</link>
+  <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g6-range-tests/feed">Nordic Motoring</source>
+</item>
+<item>
+  <title>Cold weather range test: new EV models tested in Norway</title>
+  <link>https://news.example.com/g7-norway-test</link>
+  <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+  <source url="https://news.example.com/g7-norway-test/feed">Global Auto Weekly</source>
+</item>
+</channel>
+</rss>

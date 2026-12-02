@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "question_id": 700001,
+      "title": "How do I calculate the real cost of owning an electric vehicle?",
+      "link": "https://mechanics.example.stackexchange.com/questions/700001",
+      "score": 12,
+      "answer_count": 3,
+      "creation_date": 1796166000
+    },
+    {
+      "question_id": 700002,
+      "title": "Why does my EV battery drain while parked?",
+      "link": "https://mechanics.example.stackexchange.com/questions/700002",
+      "score": 8,
+      "answer_count": 2,
+      "creation_date": 1796144400
+    },
+    {
+      "question_id": 700003,
+      "title": "Are home chargers safe in cold weather?",
+      "link": "https://mechanics.example.stackexchange.com/questions/700003",
+      "score": 5,
+      "answer_count": 1,
+      "creation_date": 1796122800
+    },
+    {
+      "question_id": 700004,
+      "title": "Can I charge my electric vehicle from a solar panel setup?",
+      "link": "https://mechanics.example.stackexchange.com/questions/700004",
+      "score": 15,
+      "answer_count": 4,
+      "creation_date": 1796108400
+    },
+    {
+      "question_id": 700005,
+      "title": "Does fast charging damage EV batteries over time?",
+      "link": "https://mechanics.example.stackexchange.com/questions/700005",
+      "score": 21,
+      "answer_count": 6,
+      "creation_date": 1796094000
+    }
+  ]
+}

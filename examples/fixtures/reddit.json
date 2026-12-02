@@ -1,0 +1,83 @@
+{
+  "data": {
+    "children": [
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr01",
+          "title": "They don't want you to know how cheap EV batteries have become",
+          "permalink": "/r/electricvehicles/comments/evr01/battery_prices/",
+          "created_utc": 1796187600,
+          "score": 4300,
+          "num_comments": 890
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr02",
+          "title": "What nobody talks about: EV repair costs after minor accidents",
+          "permalink": "/r/electricvehicles/comments/evr02/repair_costs/",
+          "created_utc": 1796169600,
+          "score": 2100,
+          "num_comments": 450
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr03",
+          "title": "EV charging etiquette - who unplugs whom?",
+          "permalink": "/r/electricvehicles/comments/evr03/etiquette/",
+          "created_utc": 1796155200,
+          "score": 890,
+          "num_comments": 233
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr04",
+          "title": "How do I calculate the real cost of owning an electric vehicle?",
+          "permalink": "/r/electricvehicles/comments/evr04/real_cost/",
+          "created_utc": 1796133600,
+          "score": 320,
+          "num_comments": 141
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr05",
+          "title": "Rental fleets are going electric and drivers are confused",
+          "permalink": "/r/electricvehicles/comments/evr05/rental_fleets/",
+          "created_utc": 1796112000,
+          "score": 1500,
+          "num_comments": 300
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr06",
+          "title": "What is the true cost of owning an electric vehicle?",
+          "permalink": "/r/electricvehicles/comments/evr06/true_cost/",
+          "created_utc": 1796101200,
+          "score": 260,
+          "num_comments": 88
+        }
+      },
+      {
+        "kind": "t3",
+        "data": {
+          "id": "evr07",
+          "title": "Miracle cure for EV range anxiety: the truth about fast charging",
+          "permalink": "/r/electricvehicles/comments/evr07/miracle_cure/",
+          "created_utc": 1796180400,
+          "score": 1870,
+          "num_comments": 512
+        }
+      }
+    ]
+  }
+}
