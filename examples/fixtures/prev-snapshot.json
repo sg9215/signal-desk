@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-12-01T12:00:00Z",
+  "item_count": 8,
+  "items": [
+    {
+      "comments": null,
+      "created_utc": 1796068800,
+      "fetched_at": 1796126400,
+      "id": "edd5a6c83ba97d94",
+      "native_id": "p-g1",
+      "score": null,
+      "source": "gnews",
+      "title": "EV subsidies extended in budget deal",
+      "url": "https://news.example.com/p1-subsidies-extended"
+    },
+    {
+      "comments": null,
+      "created_utc": 1796061600,
+      "fetched_at": 1796126400,
+      "id": "114e8e046024dc76",
+      "native_id": "p-g2",
+      "score": null,
+      "source": "gnews",
+      "title": "Subsidies debate stalls in senate",
+      "url": "https://news.example.com/p2-subsidies-debate"
+    },
+    {
+      "comments": 210,
+      "created_utc": 1796054400,
+      "fetched_at": 1796126400,
+      "id": "b2b2ed5085b0c5d5",
+      "native_id": "p-r1",
+      "score": 980,
+      "source": "reddit",
+      "title": "EV subsidies explained for new buyers",
+      "url": "https://www.reddit.com/r/electricvehicles/comments/pr1/subsidies/"
+    },
+    {
+      "comments": 280,
+      "created_utc": 1796047200,
+      "fetched_at": 1796126400,
+      "id": "2bc16f91b9e6c6af",
+      "native_id": "p-h1",
+      "score": 310,
+      "source": "hackernews",
+      "title": "Subsidies and the real price of electric cars",
+      "url": "https://news.ycombinator.com/item?id=p1"
+    },
+    {
+      "comments": 96,
+      "created_utc": 1796040000,
+      "fetched_at": 1796126400,
+      "id": "3baed7291b03e4f4",
+      "native_id": "p-h2",
+      "score": 140,
+      "source": "hackernews",
+      "title": "Charging network expands slowly in rural areas",
+      "url": "https://news.ycombinator.com/item?id=p2"
+    },
+    {
+      "comments": 155,
+      "created_utc": 1796047200,
+      "fetched_at": 1796126400,
+      "id": "90d744c7c329b100",
+      "native_id": "p-r2",
+      "score": 700,
+      "source": "reddit",
+      "title": "Battery swap stations tested in Europe",
+      "url": "https://www.reddit.com/r/electricvehicles/comments/pr2/battery_swap/"
+    },
+    {
+      "comments": null,
+      "created_utc": 1796043600,
+      "fetched_at": 1796126400,
+      "id": "fbcaa9dfcb62d5ec",
+      "native_id": "p-g3",
+      "score": null,
+      "source": "gnews",
+      "title": "Electric vehicle sales steady in Q3",
+      "url": "https://news.example.com/p3-ev-sales-q3"
+    },
+    {
+      "comments": 130,
+      "created_utc": 1796050800,
+      "fetched_at": 1796126400,
+      "id": "efc885473d1b7585",
+      "native_id": "p-h3",
+      "score": 90,
+      "source": "hackernews",
+      "title": "Ask HN: best home charger for cold climates?",
+      "url": "https://news.ycombinator.com/item?id=p3"
+    }
+  ],
+  "schema": "signal-desk/snapshot@1",
+  "sources": {
+    "gnews": {
+      "error": null,
+      "items": 0,
+      "ok": true,
+      "requested": true
+    },
+    "hackernews": {
+      "error": null,
+      "items": 0,
+      "ok": true,
+      "requested": true
+    },
+    "reddit": {
+      "error": null,
+      "items": 0,
+      "ok": true,
+      "requested": true
+    },
+    "stackexchange": {
+      "error": null,
+      "items": 0,
+      "ok": true,
+      "requested": true
+    }
+  },
+  "stamp": "20261201T120000Z",
+  "topic": "electric vehicles",
+  "version": "1.0.0",
+  "window": "daily"
+}
